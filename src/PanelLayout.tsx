@@ -92,8 +92,8 @@ export default function PanelLayout() {
         <SidebarFooter className="gap-3 p-4">
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-end gap-2">
             <div className="flex min-w-0 flex-col gap-2">
-              <Badge variant="outline" className="self-start">{loading ? "同步中" : data.error ? "连接待配置" : data.updatedAt ? "真实用量" : "未连接"}</Badge>
-              <p className="text-xs text-muted-foreground">{downloadError ?? `${data.orgs.length} 个组织 · CNB`}</p>
+              <Badge variant="outline" className="self-start">{loading ? "同步中" : data.error ? "连接待配置" : data.updatedAt ? "已连接" : "未连接"}</Badge>
+              <p className="text-xs text-muted-foreground">{downloadError ?? `${data.orgs.length} 个组织`}</p>
             </div>
             {downloadLink && update && (
               <Tooltip>

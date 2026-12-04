@@ -36,7 +36,7 @@ export function TokenSettings() {
     try {
       await invoke<AuthInfo>("auth_save", { token: token.trim(), persist });
       setToken("");
-      setSuccess(persist ? "Token 已验证并保存，正在读取真实数据。" : "Token 已验证，仅本次会话使用；退出后重新检测已有凭据。正在读取真实数据。");
+      setSuccess(persist ? "Token 已验证并保存，正在读取数据。" : "Token 已验证，仅本次会话使用");
       void refresh();
     } catch (error) { setError(String(error)); }
     finally { setBusy(false); }
