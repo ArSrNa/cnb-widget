@@ -30,7 +30,7 @@ export default function HomePage() {
   const tokenSource = auth?.savedToken ? "应用保存的 Token" : auth?.environmentPresent ? "CNB_TOKEN 环境变量" : null;
 
   return <>
-    <PageHeading title="首页" description="连接 CNB，查看真实组织用量。" media={<Avatar size="lg"><AvatarFallback><Gauge className="size-5" /></AvatarFallback></Avatar>} action={<Button variant="outline" disabled={loading} onClick={() => void refresh(true)}>{loading ? <Spinner data-icon="inline-start" /> : <RefreshCw data-icon="inline-start" />}刷新用量</Button>} />
+    <PageHeading title="首页" description="连接 CNB，查看组织用量。" media={<Avatar size="lg"><AvatarFallback><Gauge className="size-5" /></AvatarFallback></Avatar>} action={<Button variant="outline" disabled={loading} onClick={() => void refresh(true)}>{loading ? <Spinner data-icon="inline-start" /> : <RefreshCw data-icon="inline-start" />}刷新用量</Button>} />
     <Collapsible open={connectionOpen} onOpenChange={setConnectionExpanded} className="flex flex-col gap-4">
       <Card>
         <CardHeader>

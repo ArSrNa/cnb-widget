@@ -56,7 +56,7 @@ export default function NpcPage() {
             {FILTERS.map(({ value, label }) => <ToggleGroupItem key={value} value={value} aria-label={`筛选${label}任务`}>{label}</ToggleGroupItem>)}
           </ToggleGroup>
           <Button className="self-start" variant="outline" disabled={loading} onClick={() => void refresh(true)}>{loading && <Spinner data-icon="inline-start" />}刷新任务</Button>
-          {loading && <CardDescription role="status">正在读取真实任务状态…</CardDescription>}
+          {loading && <CardDescription role="status">正在读取任务状态…</CardDescription>}
           {(data.error || data.warnings.length > 0) && <Alert variant="destructive"><AlertCircle /><AlertTitle>部分任务暂不可用</AlertTitle><AlertDescription>{data.error ?? data.warnings.slice(0, 3).join("；")}{data.warnings.length > 3 && `；另有 ${data.warnings.length - 3} 项读取失败`}</AlertDescription></Alert>}
           {error && <Alert variant="destructive"><AlertCircle /><AlertTitle>打开失败</AlertTitle><AlertDescription>{error}</AlertDescription></Alert>}
           {issues.length === 0 ? (

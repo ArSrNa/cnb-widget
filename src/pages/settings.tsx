@@ -159,7 +159,7 @@ export default function SettingsPage() {
                 <UsageRing percent={usage.percent} warning={usage.warning} label={`${usage.org?.name ?? "组织不可用"} ${usage.metric.label} ${usage.display.label}`} />
                 <StatusCount count={count} label={status.label} />
               </div>
-              <FieldDescription>{usage.org?.name ?? "组织不可用"} · {usage.metric.label} · {usage.display.label} · 真实数据</FieldDescription>
+              <FieldDescription>{usage.org?.name ?? "组织不可用"} · {usage.metric.label} · {usage.display.label}</FieldDescription>
             </Field>
           </FieldGroup>
         </CardContent>
